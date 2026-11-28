@@ -1,13 +1,13 @@
 {
   "schema": "virchuebio-site-release/3",
-  "version": "3.0",
-  "publishedAt": "2026-11-21T12:59:35.970Z",
+  "version": "3.0.1",
+  "publishedAt": "2026-11-28T03:30:58.317Z",
   "mode": "public",
   "domain": "www.virchuebio.com",
   "changelog": {
-    "newest": "3.0",
-    "date": "2026-11-22",
-    "sha256": "2c7007a127a1b1eb74d02ed59226d5e1f4ac04bff6211d91adf7ccc2da4bc8d3"
+    "newest": "3.0.1",
+    "date": "2026-11-28",
+    "sha256": "60acc615219b651202c06f18edde57def418ab3cf6661c5a252386c5ee4b78c2"
   },
   "forgeflowBuild": {
     "sourceHashes": {
@@ -93,20 +93,20 @@
       "bytes": 560
     },
     "CHANGELOG.md": {
-      "sha256": "2c7007a127a1b1eb74d02ed59226d5e1f4ac04bff6211d91adf7ccc2da4bc8d3",
-      "bytes": 12775
+      "sha256": "60acc615219b651202c06f18edde57def418ab3cf6661c5a252386c5ee4b78c2",
+      "bytes": 13571
     },
     "CNAME": {
       "sha256": "3e47e0f00befc122fe89357ae646e3274bf9dcf4febfd9f022cdb2bdb9957989",
       "bytes": 19
     },
     "README.md": {
-      "sha256": "3add0a9e8f2ee3ff12fc613c438381239794cdb209612dfbd0c24458bc252649",
-      "bytes": 539
+      "sha256": "8fe8bff3bc02c3a75adc04f662976d45f5a615afbeed7a51bcd848f6ca7eaaed",
+      "bytes": 541
     },
     "app/dicom-extract.html": {
-      "sha256": "228072e3abfa62013943db902778c6f3ac103c6576d992fdc1f9c3b503989fd3",
-      "bytes": 59895
+      "sha256": "8939d7907b57184ba53b4bbf955e2ccea39cb05914e76f6c2f1a2cd8f24d8687",
+      "bytes": 59901
     },
     "app/examples/cta-phantom/IM0001.dcm": {
       "sha256": "4bbd599aa8add2e66b38f9e82749e2ed5db00c20b2a455a7c942149985887c45",
@@ -477,12 +477,12 @@
       "bytes": 2468784
     },
     "app/index.html": {
-      "sha256": "7e33dc4649998ead2c5e4a4f2a82595bc2c7fe78552b91e38b37693b2d906570",
-      "bytes": 610602
+      "sha256": "fd26ec7aa7379d6a741be745a621a6c73da416c4a68e53c83877166a46314ebd",
+      "bytes": 610612
     },
     "app/start.html": {
-      "sha256": "04bd6ad5281c4e13197f50bf48321a549918f28cdfc793b3d962ee95012aeef0",
-      "bytes": 21233
+      "sha256": "77d85cd368e144ed0fa1a4bfc937433f25b0681c5c5b7b1064570795e348d8e6",
+      "bytes": 21237
     },
     "app/vendor/THREE-LICENSE.txt": {
       "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
@@ -561,12 +561,12 @@
       "bytes": 701356
     },
     "app/vessel-fsi.html": {
-      "sha256": "cb87d28e473c6459676b98b66a22266b59d3ef1044b4d57b3b2658aaa5480109",
-      "bytes": 86744
+      "sha256": "b41d2e08b0357fb79f0dc26d3f9b457ca89ec85cfc97fe5a28ca34ecd1dda512",
+      "bytes": 86750
     },
     "app/vessel-prep.html": {
-      "sha256": "017fcf54f38cdb2f70d6c4655644bde8e705ac159a54ef7ed45a9eaacbae17d5",
-      "bytes": 121722
+      "sha256": "7253c3e4cd8462aca31582932139bc391152c8ca1288f025f8462c47ce704a98",
+      "bytes": 121730
     },
     "assets/fonts/FONT-LICENSES.txt": {
       "sha256": "c9971b94056e43c2301a97e13093d8b88e9d6a117058cd7307780b83a98bac4c",
@@ -613,8 +613,8 @@
       "bytes": 7065657
     },
     "assets/site.css": {
-      "sha256": "79348115977c5c061c31f808c7547f67277c010f8c54445c76963fea9dc64aee",
-      "bytes": 31086
+      "sha256": "86ee195182ca1a6e4008a510adda33232bb1d1d774a70ec5038a6a77e99ef93f",
+      "bytes": 31130
     },
     "assets/story.js": {
       "sha256": "27c0c79658f74b60d612b81cf2bc61b2d9c3985ec9f9ce293986bf1ec1150c0d",
@@ -653,56 +653,56 @@
       "bytes": 4751842
     },
     "changelog.html": {
-      "sha256": "72c34164d98dbe4c455c36cde4b248d400beebe6a5aa8fe46245c08fe903fb88",
-      "bytes": 17617
+      "sha256": "93c9c217310f48133fb2773e2d97a5ae5cd4043e0ff65d1b463251b42db8bce0",
+      "bytes": 18711
     },
     "community.html": {
-      "sha256": "d17576980784c2677825ec9aa8a469b1df7d84b5c1d5adc5b5b0c2aae9dcfd26",
-      "bytes": 6355
+      "sha256": "559e27735f1e56dfaf199d73500c33e5204622036f2002716786fc1c0fe854fa",
+      "bytes": 6357
     },
     "contact.html": {
-      "sha256": "cff2a68d82f58b8ba9c58c6a53869ed553ee5a9bc8174d5fc2054f0f05a1cfc0",
-      "bytes": 4986
+      "sha256": "45662e60f53f4a5279fc64cdc110b8d0152f520591d778f24c70724a0c7e7959",
+      "bytes": 4988
     },
     "favicon.svg": {
       "sha256": "c7734d95757ed800905d78d4b633e233455055796cb327e072ccf587c649d713",
       "bytes": 8082
     },
     "index.html": {
-      "sha256": "bb4332be84e5f777e64392da613a813c50e405a80463c7a25d61508dc2326d65",
-      "bytes": 23855
+      "sha256": "1f473a5d829222fc2234cb6bda4aa06356831f42ad923ebedd5e14de6d95a6c9",
+      "bytes": 23861
     },
     "privacy.html": {
-      "sha256": "191de8613cc350f9595ec82f8cfac9a8da69225d91d539818782d3261fc3b624",
-      "bytes": 9772
+      "sha256": "2937d017be5c8c0ad1469d568875ee1449d0eb66bc5081578ef5b85101aae6d9",
+      "bytes": 9774
     },
     "robots.txt": {
       "sha256": "17f15a556bbe026640db462476659d39c78639a926c6cc93410b3ce3ad710878",
       "bytes": 39
     },
     "team.html": {
-      "sha256": "b222197fe5fc768d500e7abb1e396334a3befea27b3877a9a7409cb9c70f2dfe",
-      "bytes": 10766
+      "sha256": "4b7825b2959757c2678b552e48f6bf277762627a3630170c676bf80e5e56b2a7",
+      "bytes": 11078
     },
     "terms.html": {
-      "sha256": "a0abb27f7195ba267e9075035d73aa686f6392a0360d6ff6755a6d327fb333f0",
-      "bytes": 10213
+      "sha256": "bc6f8fc7295fc4c546ebcd8c4717b15cfbe7db421de66a5699329b86668b3fe0",
+      "bytes": 10215
     },
     "zh/community.html": {
-      "sha256": "bdacb19abd08867008fcb3bf33beb67f2aebf48fc9592c7a5068f375c138eebe",
-      "bytes": 6584
+      "sha256": "110598b38db8de32399a05abbdfc58f6644b1e3ef22937cc790c79da8df98284",
+      "bytes": 6586
     },
     "zh/contact.html": {
-      "sha256": "bc55d0119507fd8409d13b9897498388dd0b387e801cd09c1e242475be010f77",
-      "bytes": 5234
+      "sha256": "32ef8d2e38bc41a6fb327d8a7746037efa2cb211436efaa87b30dadb4bc832fe",
+      "bytes": 5236
     },
     "zh/index.html": {
-      "sha256": "732d1c714cb7caf1c14151d30830069f146dab4fef15d99e327ef22b13d977bf",
-      "bytes": 24086
+      "sha256": "0b8d31348f3b1fe24cc491fc8866a9037da5bb0c5c2cc77f2b854c738733621c",
+      "bytes": 24092
     },
     "zh/team.html": {
-      "sha256": "e6f75c2c94786912a224451fcd9dd45e9df78cec423fa5f4c1c35e482f5ccf87",
-      "bytes": 10679
+      "sha256": "dca1d0aeec27f070df68ad6ec3b38cb0092a5f3df4c17b46cab47cf957225150",
+      "bytes": 10873
     }
   },
   "wrapper": "Public pages from pages/. App pages hardened by tools/harden.mjs: method panels and manuscript provenance replaced, code minified, comments removed.",

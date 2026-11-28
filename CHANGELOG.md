@@ -10,6 +10,16 @@ How versions are numbered:
 
 Every update that changes what the website shows gets a new version number and an entry here before it is published. Set the same number in `site-config.json` (`platform.version`). `tools/publish.mjs` refuses to publish if the two don't match, or if the content changed but the version didn't. See the README, "Versions and the changelog".
 
+## X 3.0.1 — 2026-11-28
+
+The team page now shows Allan Sun first, as co-founder of VirchueBio, with the rest of the team as his advisors. The platform itself is unchanged.
+
+### Website
+
+- **Allan first.** "Our team" now opens with Allan Sun, Research Scientist in Mechanobiology and Co-Founder of VirchueBio. Dr Mackenzie Siyuan Zhuang follows, then Professor Ken-Tye Yong, Dr Yunduo (Charles) Zhao and Dr Haimei (Helen) Zhao.
+- **Advisors to Allan.** Under the page title: "Allan Sun is the co-founder of VirchueBio. The rest of us serve as advisors to Allan: we only give him advice and suggestions." Each advisor's card now ends with "Advisor to Allan Sun"; Dr Zhuang's card no longer says "Co-Founder of VirchueBio".
+- The Chinese team page says the same. Page headers show version 3.0.1.
+
 ## X 3.0 — 2026-11-22
 
 A new module, vessel wall motion, and DICOM extraction that reads compressed and multi-frame scans. Both built by Allan.
